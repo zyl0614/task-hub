@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "任务执行总结",
+  "type": "object",
+  "properties": {
+    "completed": {
+      "type": "boolean",
+      "description": "任务是否完成"
+    },
+    "changed_files": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "本次改动的文件路径列表"
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": ["low", "medium", "high"],
+      "description": "改动风险等级"
+    },
+    "summary": {
+      "type": "string",
+      "description": "做了什么的简要说明"
+    },
+    "verification": {
+      "type": "string",
+      "description": "验证了什么、结果如何"
+    },
+    "remaining_issues": {
+      "type": "string",
+      "description": "遗留问题或风险，没有则写无"
+    }
+  },
+  "required": ["completed", "changed_files", "risk_level", "summary"],
+  "additionalProperties": false
+}

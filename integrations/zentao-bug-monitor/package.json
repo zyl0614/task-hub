@@ -1,0 +1,19 @@
+{
+  "name": "zentao-bug-monitor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "禅道 Bug 监测 / 分类 / 半自动修复工具（浏览器自动化 + Edge）",
+  "type": "module",
+  "scripts": {
+    "login": "node src/login.js",
+    "fetch": "node src/fetch-bugs.js",
+    "detail": "node src/fetch-detail.js",
+    "run": "node src/index.js",
+    "refresh": "npm run login && npm run fetch && npm run detail && npm run run",
+    "select": "node src/select.js",
+    "web": "node src/web.js"
+  },
+  "dependencies": {
+    "playwright-core": "^1.55.0"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "repo": "",
+  "codex_runner": "codex_run.py",
+  "python_exe": "python",
+  "claude_exe": "",
+  "codex_exe": "codex",
+  "client_app": "codex",
+  "review_cli": "claude",
+  "dispatch_cli": "codex",
+  "pass_score": 80,
+  "must_read_docs": [
+    "任务管理系统注意事项.md"
+  ],
+  "codex_sandbox": "workspace-write",
+  "claude_sandbox": "workspace-write",
+  "timeout_seconds": 1200,
+  "auto_rework": false,
+  "rework_mode": "manual",
+  "max_reworks": 2,
+  "review_popup": true,
+  "notify_enabled": true,
+  "review_exit_grace_seconds": 30,
+  "structured_summary": true,
+  "summary_schema": "schema/summary.schema.json",
+  "max_concurrency": 3,
+  "quick_dirs": [],
+  "polish_enabled": true,
+  "polish_model": "haiku",
+  "polish_timeout_seconds": 90,
+  "complexity_models": {
+    "simple": "",
+    "medium": "",
+    "complex": ""
+  },
+  "codex_sessions_dir": "",
+  "cards_model": "",
+  "cards_timeout_seconds": 180,
+  "zentao": {
+    "launcher": "integrations/zentao-bug-monitor/start-bug-monitor.bat",
+    "pythonw": "",
+    "node_dir": "",
+    "output_dir": "integrations/zentao-bug-monitor/output",
+    "base_url": "",
+    "handoff": "handoff/from_chandao.json"
+  },
+  "review_hardening": true,
+  "claude_allowed_tools": ["Read", "Glob", "Grep"],
+  "claude_disallowed_tools": ["Write", "Edit", "Bash", "NotebookEdit", "Task", "WebFetch", "WebSearch", "KillShell", "BashOutput"]
+}

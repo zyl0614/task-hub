@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# 本地配置与密钥
+config.json
+.env
+.env.*
+!.env.example
+
+# 运行时数据
+tasks/
+tasks-index.json*
+audit-archive/
+handoff/
+knowledge/cards/
+.workbuddy/
+
+# 禅道模块运行产物
+node_modules/
+state/
+output/
+
+# 日志与临时文件
+*.log
+*.tmp
+*.bak
+*.sqlite
+*.db
+.DS_Store
